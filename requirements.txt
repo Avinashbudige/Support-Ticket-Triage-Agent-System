@@ -27,7 +27,7 @@ httpx==0.25.2
 aiohttp==3.9.1
 
 # Environment Configuration
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Utilities
 tenacity==8.2.3
