@@ -1,0 +1,59 @@
+# Core Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Data Validation and Serialization
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+alembic==1.13.1
+
+# Caching
+redis==5.0.1
+hiredis==2.3.2
+
+# AI/ML Libraries
+langchain==0.1.0
+langchain-openai==0.0.2
+langgraph==0.0.20
+openai==1.6.1
+
+# Async Support
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Environment Configuration
+python-dotenv==1.0.0
+
+# Utilities
+tenacity==8.2.3
+pydantic-core==2.14.6
+
+# Monitoring and Observability
+prometheus-client==0.19.0
+structlog==24.1.0
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+# Testing (dev dependencies)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-httpx==0.28.0
+httpx==0.25.2
+hypothesis==6.92.2
+factory-boy==3.3.0
+faker==21.0.0
+
+# Development Tools
+black==23.12.1
+ruff==0.1.9
+mypy==1.8.0
+pre-commit==3.6.0
