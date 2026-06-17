@@ -1,7 +1,7 @@
 # Core Web Framework
 fastapi==0.104.1
 uvicorn[standard]==0.24.0
-python-multipart==0.0.6
+python-multipart==0.0.31
 
 # Data Validation and Serialization
 pydantic==2.5.3
